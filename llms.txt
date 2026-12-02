@@ -12,6 +12,8 @@ Enquiries: use the contact form at https://acousticbureau.com.au/#contact-anchor
 - [NCC Part F7 sound insulation advice](https://acousticbureau.com.au/services/ncc-part-f7-sound-insulation-advice/): Acoustic advice for NCC Part F7 sound transmission and insulation in apartments, hotels and mixed-use buildings in Perth and WA, from design through to testing.
 - [Environmental noise assessment](https://acousticbureau.com.au/services/environmental-noise-assessment-wa/): Environmental noise assessments in WA: baseline monitoring, noise modelling and compliance with the Environmental Protection (Noise) Regulations 1997 for industrial and commercial sites.
 - [Transport noise assessment (SPP 5.4)](https://acousticbureau.com.au/services/transport-noise-assessment-spp54/): Road and rail transport noise assessments under State Planning Policy 5.4 in WA: monitoring, noise modelling and mitigation for subdivisions and sensitive developments.
+- [Commercial fit-out acoustics](https://acousticbureau.com.au/services/commercial-fitout-acoustics/): Acoustic design for commercial fit-outs in Perth and WA: speech privacy, room acoustics, HVAC noise, NCC, Green Star and WELL, with testing and commissioning.
+- [Healthcare acoustics](https://acousticbureau.com.au/services/healthcare-acoustics/): Acoustic consulting for hospitals, medical centres and healthcare facilities in Perth and WA: speech privacy, room acoustics, plant noise and sound insulation.
 
 ## Other
 - [Home](https://acousticbureau.com.au/)

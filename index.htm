@@ -166,6 +166,9 @@
 @media (max-width:480px){.ab-nav-logo{margin-right:6px;}.ab-nav-logo img{width:20px;height:20px;}}
 </style><style>
 nav.jDe9Eg>ul{position:relative;z-index:1;}
+@media (max-width:400px){.mobile-nav-list .ab-nav-logo{display:none !important;}.mobile-nav-list li{flex:0 0 auto !important;white-space:nowrap;}.mobile-nav-list{justify-content:space-evenly !important;}.mobile-nav-list a,.mobile-nav-list a span{white-space:nowrap;}}
+@media (max-width:345px){.mobile-nav-list li{font-size:12px !important;}.mobile-nav-list a span{font-size:12px !important;}}
+
 /* Keep the header visible at all times, including after clicking a header link */
 .jDe9Eg{position:fixed !important;top:0 !important;left:0;right:0;width:100%;z-index:10000 !important;}
 .l3vAqg::before{content:"";display:block;height:48px;}
@@ -176,7 +179,7 @@ html{scroll-padding-top:48px;}
   animation:ab-dot-in 1.3s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(.3s + var(--i)*.09s);}
 @keyframes ab-dot-in{0%{transform:translateX(100vw);}100%{transform:translateX(0);}}
 @media (max-width:480px){.ab-dots{gap:4px;padding-left:12px;}.ab-dots span{width:8px;height:8px;}}
-@media (max-width:359px){.ab-dots{display:none;}}
+@media (max-width:560px){.ab-dots{display:none;}}
 @media (prefers-reduced-motion:reduce){.ab-dots span{animation:none;transform:none;}}
 </style><style>
 .ab-title .ab-l{display:inline-block;opacity:0;transform:translateY(.25em);filter:blur(4px);

@@ -14,6 +14,7 @@ Enquiries: use the contact form at https://acousticbureau.com.au/#contact-anchor
 - [Transport noise assessment (SPP 5.4)](https://acousticbureau.com.au/services/transport-noise-assessment-spp54/): Road and rail transport noise assessments under State Planning Policy 5.4 in WA: monitoring, noise modelling and mitigation for subdivisions and sensitive developments.
 - [Commercial fit-out acoustics](https://acousticbureau.com.au/services/commercial-fitout-acoustics/): Acoustic design for commercial fit-outs in Perth and WA: speech privacy, room acoustics, HVAC noise, NCC, Green Star and WELL, with testing and commissioning.
 - [Healthcare acoustics](https://acousticbureau.com.au/services/healthcare-acoustics/): Acoustic consulting for hospitals, medical centres and healthcare facilities in Perth and WA: speech privacy, room acoustics, plant noise and sound insulation.
+- [Utilities acoustics](https://acousticbureau.com.au/services/utilities-acoustics/): Noise assessments for utilities in Perth and WA: desalination plants, pumping stations and electricity substations, for approvals and noise compliance.
 
 ## Other
 - [Home](https://acousticbureau.com.au/)
